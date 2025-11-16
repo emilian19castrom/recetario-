@@ -1,0 +1,68 @@
+<!-- Archivo principal HTML -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recetario de Sushi</title>
+
+  <!-- Enlace al archivo CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Encabezado principal -->
+  <header>
+    <h1>🍣Recetario de Sushi (*/ω＼*)</h1>
+    <nav>
+      <!-- Navegación simple -->
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#recetas">Recetas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección principal -->
+  <main id="inicio">
+    <section class="intro">
+      <h2>Bienvenido :) </h2>
+      <p>En este sitio encontraras algunas de mis recetas favoritaqs de sushi para que lo prepares tu mismo en casa.</p>
+      <button id="mostrarRecetasBtn">Ver Recetas</button>
+    </section>
+
+    <!-- Galería de recetas -->
+    <section id="recetas" class="recetas">
+      <h2>Recetas populares</h2>
+      <div class="galeria">
+        <!-- Cada tarjeta representa una receta -->
+        <div class="tarjeta">
+          <img src="clasico.avif" alt="Sushi roll clásico">
+          <h3>Roll Clásico</h3>
+          <p>Arroz, alga nori, salmón y aguacate.</p>
+        </div>
+
+        <div class="tarjeta">
+          <img src="nigiri.avif" alt="Nigiri de salmón">
+          <h3>Nigiri de Salmón</h3>
+          <p>Delicioso arroz con filete de salmón fresco.</p>
+        </div>
+
+        <div class="tarjeta">
+          <img src="mixto.avif" alt="Sashimi mixto">
+          <h3>Sashimi Mixto</h3>
+          <p>Selección de pescados frescos cortados finamente.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer id="contacto">
+    <p>Hecho con 🍣 por amantes del sushi | © 2025 Recetario Sushi</p>
+  </footer>
+
+  <!-- Enlace al archivo JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
